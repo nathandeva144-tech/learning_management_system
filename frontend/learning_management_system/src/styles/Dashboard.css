@@ -1,0 +1,18 @@
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  min-width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  flex: 1;
+}
+
+.dashboard-card h3 {
+  color: #4f46e5;
+}
+
+.dashboard-card p {
+  font-size: 30px;
+  font-weight: bold;
+}
